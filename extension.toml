@@ -1,0 +1,27 @@
+id = "passcraft"
+name = "Passcraft"
+description = "Learn React, JavaScript, TypeScript, Node.js, Rust and Laravel Rust by building real projects in Zed, with checks and hints every time you save."
+version = "0.1.0"
+schema_version = 1
+authors = ["Passcraft"]
+repository = "https://github.com/CarreraPHP/passcraft-zed"
+
+# The Passcraft host: a Node program that Zed runs as a language server. It runs the course's app,
+# checks and commands, opens files in Zed, and serves the Passcraft panel (Task, Preview, Terminal)
+# in the browser. It attaches to every language a course uses, so it starts with the first file.
+[language_servers.passcraft]
+name = "Passcraft"
+languages = [
+  "JavaScript",
+  "TypeScript",
+  "TSX",
+  "JSON",
+  "JSONC",
+  "CSS",
+  "HTML",
+  "Markdown",
+  "Rust",
+  "TOML",
+  "YAML",
+  "Plain Text",
+]
